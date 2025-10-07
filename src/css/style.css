@@ -1,0 +1,359 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: poppins, sans-serif;
+}
+:root{
+    --buttons: #0555FF;
+    --h1-color: #050038;
+    --gray: #5B5E6D;
+    --black: #000000;
+    --white: #ffffff;
+}
+.container{
+  /* max-width: 1280px; */
+  /* padding-top: 20px; */
+  /* padding-left: 130px; */
+  /* padding-right: 40px; */
+  margin: auto;
+  /* padding-left: auto; */
+  /* padding-right: auto; */
+
+}
+body{
+    /* max-width: 1280px; */
+}
+.button{
+    background-color: var(--buttons);
+    color: white;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 20px 0 30px; */
+    padding-top: 30px;
+    /* background-color:var(--gray); */
+    padding: 50px 40px;
+    padding-left: 100px;
+    padding-right: 100px;
+
+}
+.nav-icon{
+    margin-left: 100px;
+}
+.nav-menu{
+    display: flex;
+    gap: 60px;
+}
+.nav-menu__items{
+    list-style: none;
+    color: var(--h1-color);
+    transition: 0.5s;
+    font-size: 15px;
+    /* margin-left: 200px; */
+
+}
+.nav-menu__items:hover{
+    /* color: var(--white); */
+    color: var(--buttons);
+    cursor: pointer;
+}
+.nav img{
+    width: 100px;
+}
+.button{
+    padding: 13px 33px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-style: 16px;
+    transition: 0.5s;
+}
+.button:hover{
+    background-color: var(--white);
+    color: var(--buttons);
+}
+.signin{
+    text-decoration: none;
+    color: var(--black);
+    margin-right: 20px;
+    transition: 0.5s;
+
+}
+.signin:hover{
+    color: var(--white);
+    border: 2px solid black;
+    background-color: var(--buttons);
+    padding: 13px 33px;
+    border-radius: 50px;
+    
+}
+.hero{
+    /* display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px; */
+    text-align: center;
+
+}
+
+
+ .hero h1{
+     font-size:55px;
+     color: var(--h1-color);
+     margin-bottom: 30px;
+     font-weight: 800;
+     line-height: 60px;
+     max-width: 640px; 
+     margin-left: 450px;
+     margin-top: 50px;
+     word-spacing: 5px;
+     line-height: 70px;
+     letter-spacing: 3px;
+}
+
+   .hero p{
+    color: var(--gray);
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto 40px 500px;
+    max-width: 500px;
+   }
+
+
+/* .hero-buttons{
+    display: flex;
+} */
+ .hero-buttons{
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    gap: 20px;
+
+ }
+ .button2{
+    border: none;
+    padding: 13px 33px;
+    border-radius: 50px;
+    transition: 0.5s;
+ }
+ .button2:hover{
+    background-color: var(--buttons);
+    color: var(--white);
+ }
+ .main-pic{
+    align-items: center;
+    margin-left: 200px;
+    transition: 0.5s;
+    margin-bottom: 80px;
+ }
+.main-pic:hover{
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+ .apps{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    margin-top: 20px;
+    margin-bottom:  150px;
+    
+ }
+.apps img{
+    width: 100px;
+    height: 30px;
+    /* column-gap: 40px; */
+    /* gap: 100px; */
+}
+.line{
+    text-align: center;
+    color: var(--gray);
+    font-size: 13px;
+}
+.main{
+    text-align: center;
+    display: flex;
+    max-width: 1000px;
+
+}
+.main-text h2{
+    font-size:33px;
+    color: var(--h1-color);
+    margin-bottom: 30px;
+    margin-left: 150px;
+}
+.main-text p{
+    color: var(--gray);
+    max-width: 700px;
+    margin-left: 150px;
+    margin-bottom: 100px;
+    /* text-align: center; */
+}
+.hr {
+  width: 40%;        
+  height: 2px;       
+  background-color: #ccc; 
+  border: none;    
+  margin: 20px auto;
+  margin-bottom: 70px;
+}
+.features {
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+  padding: 80px 10px;
+  background: #fff;
+  font-family: 'Inter', sans-serif;
+  padding-right: 250px;
+  padding-left: 250px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.feature.reverse {
+  flex-direction: row-reverse;
+}
+
+.text {
+  flex: 1;
+}
+
+.text h2 {
+  font-size: 50px;
+  font-weight: 700;
+  color: var(--h1-color);
+  margin-bottom: 15px;
+}
+
+.text p {
+  color: var(--gray);
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.text a {
+  text-decoration: none;
+  color: var(--buttons);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+}
+.image img{
+    max-width: 100%;
+    height: 500px;
+    width: 500px;
+
+}
+/*?LAST PART*/
+.footer {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: var(--h1-color);
+  /* background: linear-gradient(var(--h1-color), var(--buttons)); */
+}
+
+.footer-top h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.signup {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 60px;
+}
+
+.signup input {
+  padding: 10px 15px;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  width: 250px;
+  background-color: transparent;
+}
+
+.signup button {
+  padding: 10px 20px;
+  font-size: 1em;
+  background-color: var(--buttons);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.signup button:hover {
+  background-color: blue;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.footer-column {
+  max-width: 200px;
+  color: var(--gray);
+}
+
+.footer-column h3,
+.footer-column h4 {
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer-column p {
+  font-size: 0.9em;
+  margin: 6px 0;
+  /* color: var(--gray); */
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  /* color: var(--gray); */
+}
+
+.footer-column ul li {
+  margin: 6px 0;
+  /* color: var(--gray); */
+}
+
+.footer-column a {
+  color: var(--gray);
+  text-decoration: none;
+}
+
+.footer-column a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,0.2);
+  padding-top: 15px;
+  font-size: 0.9em;
+  opacity: 0.8;
+  color: var(--gray);
+}
+

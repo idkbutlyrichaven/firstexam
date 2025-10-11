@@ -12,17 +12,14 @@
     --white: #ffffff;
 }
 .container{
-  /* max-width: 1280px; */
-  /* padding-top: 20px; */
-  /* padding-left: 130px; */
-  /* padding-right: 40px; */
   margin: auto;
-  /* padding-left: auto; */
-  /* padding-right: auto; */
-
+  
 }
 body{
     /* max-width: 1280px; */
+    margin-left: auto;
+    margin-right: auto;
+
 }
 .button{
     background-color: var(--buttons);
@@ -40,9 +37,9 @@ body{
     padding-right: 100px;
 
 }
-.nav-icon{
+/* .nav-icon{
     margin-left: 100px;
-}
+} */
 .nav-menu{
     display: flex;
     gap: 60px;
@@ -62,6 +59,11 @@ body{
 }
 .nav img{
     width: 100px;
+}
+.nav-buttons{
+  display: flex;
+  align-items: center;
+  margin-left: 10px;
 }
 .button{
     padding: 13px 33px;
@@ -91,16 +93,18 @@ body{
     
 }
 .hero{
-    /* display: flex;
+    /* display: flex; */
     align-items: center;
     justify-content: space-between;
-    padding: 80px; */
-    text-align: center;
+    /* padding: 80px; */
+    text-align:center;
 
 }
 
 
  .hero h1{
+    /* display: flex; */
+    /* align-items: center; */
      font-size:55px;
      color: var(--h1-color);
      margin-bottom: 30px;
@@ -110,16 +114,20 @@ body{
      margin-left: 450px;
      margin-top: 50px;
      word-spacing: 5px;
-     line-height: 70px;
      letter-spacing: 3px;
 }
 
    .hero p{
-    color: var(--gray);
-    font-size: 16px;
-    max-width: 600px;
-    margin: 0 auto 40px 500px;
+    
+    /* display: flex; */
+    /* flex-direction: column; */
+    /* align-items: center; */
+    justify-content: center;
+    text-align: center;
+    gap: 18px;
+    padding: 80px 24px;
     max-width: 500px;
+    margin: 0px auto 40px 500px;
    }
 
 
@@ -127,6 +135,7 @@ body{
     display: flex;
 } */
  .hero-buttons{
+  align-items: center;
     display: flex;
     justify-content: center;
     /* align-items: center; */
@@ -196,7 +205,7 @@ body{
 .hr {
   width: 40%;        
   height: 2px;       
-  background-color: #ccc; 
+  font-size: 55px;
   border: none;    
   margin: 20px auto;
   margin-bottom: 70px;
@@ -357,3 +366,184 @@ body{
   color: var(--gray);
 }
 
+/*RESPONSIVE DESIGN PART*/
+@media (max-width: 1024px) {
+  .nav {
+    padding: 30px 40px;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+    margin: 0 auto;
+    line-height: 60px;
+    max-width: 90%;
+  }
+
+  .hero p {
+    margin: 0 auto;
+    max-width: 80%;
+  }
+
+  .main-pic {
+    width: 80%;
+    margin: 40px auto;
+    display: block;
+  }
+
+  .features {
+    padding-left: 80px;
+    padding-right: 80px;
+  }
+
+  .image img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 20px;
+  }
+
+  .nav-menu {
+    display: none; 
+  }
+
+  .nav-buttons {
+    margin-top: 10px;
+  }
+
+  
+
+  .hero h1 {
+    font-size: 36px;
+    line-height: 48px;
+    margin: 20px auto;
+    max-width: 90%;
+  
+
+  .hero p {
+    font-size: 15px;
+    margin: 0 auto 20px;
+    max-width: 90%;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+    gap: 15px;
+  }
+
+   .hero h1{
+    color: var(--h1-color);
+    margin-bottom: 8px;
+    font-weight: 800;
+    line-height: 1.06;
+    max-width: 640px;
+  }
+
+  .hero p{
+    color: var(--gray);
+    font-size: 18px;
+    max-width: 720px;
+  }
+
+  .main-pic{
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 18px auto 0;
+  }
+  }
+
+  .button, .button2 {
+    width: 80%;
+  }
+
+  .main-pic {
+    width: 90%;
+    margin: 20px auto;
+  }
+
+  .apps {
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-bottom: 80px;
+  }
+
+  .apps img {
+    width: 80px;
+  }
+
+  .main-text h2 {
+    font-size: 24px;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .main-text p {
+    font-size: 15px;
+    margin-left: 0;
+    max-width: 90%;
+    margin: 0 auto 60px;
+  }
+
+  .features {
+    padding: 20px;
+    gap: 60px;
+  }
+
+  .feature {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature.reverse {
+    flex-direction: column;
+  }
+
+  .text h2 {
+    font-size: 28px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .footer-column {
+    max-width: 100%;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 28px;
+    line-height: 40px;
+  }
+
+  .hero p {
+    font-size: 14px;
+  }
+
+  .button, .button2 {
+    font-size: 14px;
+    padding: 10px 20px;
+  }
+
+  .text h2 {
+    font-size: 24px;
+  }
+
+  .text p {
+    font-size: 14px;
+  }
+}
